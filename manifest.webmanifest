@@ -1,0 +1,27 @@
+{
+  "name": "ARCA: la lluvia en Ecuador",
+  "short_name": "ARCA",
+  "description": "Si va a llover donde estás, qué calles tienen agua y por dónde ir. La lluvia, en todo el Ecuador, con Galápagos; las calles, en Guayaquil, Durán y Samborondón.",
+  "lang": "es-EC",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d1012",
+  "theme_color": "#0d1012",
+  "categories": ["weather", "navigation", "utilities"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "arca.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Buscar una ruta", "short_name": "Rutas", "url": "./#rutas", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Calles con agua", "short_name": "Calles", "url": "./#calles", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Mapa de lluvia", "short_name": "Mapa", "url": "./#mapa", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Plan familiar y ayuda", "short_name": "Prepárate", "url": "./#preparate", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
