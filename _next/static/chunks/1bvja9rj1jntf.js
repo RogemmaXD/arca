@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,18889,s=>{"use strict";var a=s.i(53350);let e=self;self.onmessage=async s=>{try{e.postMessage({id:s.data.id,ok:await (0,a.f)(s.data.q)})}catch(a){e.postMessage({id:s.data.id,no:a instanceof Error?a.message:"No se pudo calcular"})}},s.s([])}]);

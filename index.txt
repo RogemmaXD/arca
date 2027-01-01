@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/arca/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+6:I[47257,["$2"],"ClientPageRoot"]
+7:"/arca/_next/static/chunks/3x1248_v3f_8w.js"
+8:"/arca/_next/static/chunks/11g11rw64hxyz.js"
+9:"/arca/_next/static/chunks/3sgqfvnxb0l4v.js"
+a:"/arca/_next/static/chunks/2gqwdoa-37v1b.js"
+b:"/arca/_next/static/chunks/0r0t4v3b8rvj0.js"
+c:"/arca/_next/static/chunks/27n6_5n1c_4tu.js"
+d:"/arca/_next/static/chunks/1cwf7zf95mtx4.js"
+e:"/arca/_next/static/chunks/174v5uyll5dcz.js"
+f:"/arca/_next/static/chunks/01hhcyrqk50il.js"
+10:I[52683,["$2","$7","$8","$9","$a","$b","$c","$d","$e","$f"],"default"]
+13:I[97367,["$2"],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$2"],"$16"]
+19:"MetadataBoundary"
+1a:I[97367,["$2"],"$19"]
+1c:I[68027,["$2"],"default",1]
+:HL["/arca/_next/static/chunks/0kfof3s2kkaan.css","style"]
+:HL["/arca/_next/static/chunks/1zjd6wtw8-na6.css","style"]
+:HL["/arca/_next/static/chunks/0pj4qezrqnvjs.css","style"]
+:HC["/",""]
+:HL["/arca/noe/busca.svg","image"]
+5:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L6",null,{"Component":"$10","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@11","$@12"]}}],[["$","script","script-0",{"src":"/arca/_next/static/chunks/3x1248_v3f_8w.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/arca/_next/static/chunks/11g11rw64hxyz.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/arca/_next/static/chunks/3sgqfvnxb0l4v.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/arca/_next/static/chunks/2gqwdoa-37v1b.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/arca/_next/static/chunks/0r0t4v3b8rvj0.js","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/arca/_next/static/chunks/27n6_5n1c_4tu.js","async":true,"nonce":"$undefined"}],["$","script","script-6",{"src":"/arca/_next/static/chunks/1cwf7zf95mtx4.js","async":true,"nonce":"$undefined"}],["$","script","script-7",{"src":"/arca/_next/static/chunks/174v5uyll5dcz.js","async":true,"nonce":"$undefined"}],["$","script","script-8",{"src":"/arca/_next/static/chunks/01hhcyrqk50il.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/arca/_next/static/chunks/0kfof3s2kkaan.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/arca/_next/static/chunks/1zjd6wtw8-na6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/arca/_next/static/chunks/0pj4qezrqnvjs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/arca/_next/static/chunks/3qfy96eoyh-ek.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"es-EC","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var d=document.documentElement,t=localStorage.getItem(\"theme\");if(t?t===\"light\":matchMedia(\"(prefers-color-scheme: light)\").matches)d.classList.add(\"light\");if(localStorage.getItem(\"arca.texto\")===\"grande\")d.classList.add(\"big\");if(localStorage.getItem(\"arca.lugar\")||/[?&]lugar=/.test(location.search))d.classList.add(\"moving\")}catch(e){}"}}]}],["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"lostPage","children":[["$","img",null,{"src":"/arca/noe/busca.svg","alt":"","width":120,"height":144}],["$","h1",null,{"children":"Esta página no existe"}],["$","p",null,{"children":"El enlace puede estar incompleto. Todo lo de ARCA está en la página principal."}],["$","a",null,{"className":"act primary","href":"/arca/","children":"Ir a ARCA"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L1b"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1c",[["$","link","0",{"rel":"stylesheet","href":"/arca/_next/static/chunks/0kfof3s2kkaan.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/arca/_next/static/chunks/1zjd6wtw8-na6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/arca/_next/static/chunks/0pj4qezrqnvjs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"i6YgptgCLzdy6-H_hwwGU"}
+11:{}
+12:"$5:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+18:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#f5f7f7","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0d1012","media":"(prefers-color-scheme: dark)"}]]
+1d:I[27201,["$2"],"IconMark"]
+15:null
+1b:[["$","title","0",{"children":"ARCA: si llueve donde estás, en todo Ecuador"}],["$","meta","1",{"name":"description","content":"Mira si va a llover donde estás, reporta calles con agua y busca una ruta que esquive las que se inundan. En todo el Ecuador, con Galápagos. Gratis, sin cuentas ni rastreo."}],["$","link","2",{"rel":"manifest","href":"/arca/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"ARCA"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/arca/arca.svg"}],["$","link","7",{"rel":"apple-touch-icon","href":"/arca/apple-touch-icon.png"}],["$","$L1d","8",{}]]
